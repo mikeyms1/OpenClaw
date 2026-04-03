@@ -1,0 +1,39 @@
+Terms of Service
+
+By using this Discord bot ("the Bot"), you agree to the following terms:
+
+Use of the Bot:
+
+* The Bot is provided "as is" without warranties of any kind
+* You agree to use the Bot in compliance with Discord's Terms of Service
+* You may not use the Bot for illegal, harmful, or abusive activities
+
+Functionality:
+
+* The Bot processes user input and may generate automated responses using external services
+* Responses may not always be accurate or reliable
+
+Data Usage:
+
+* Use of the Bot is also governed by the Privacy Policy
+* By using the Bot, you consent to the collection and processing of data as described այնտեղ
+
+Availability:
+
+* The Bot may be updated, modified, or discontinued at any time without notice
+* The developer is not responsible for downtime or service interruptions
+
+Limitation of Liability:
+
+* The developer is not liable for any damages or losses resulting from the use of the Bot
+
+Termination:
+
+* Access to the Bot may be restricted or revoked at any time for any reason
+
+Changes:
+
+* These terms may be updated at any time without prior notice
+
+Contact:
+saundemail@hotmail.com
